@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@theme { --color-paper: #f5f0e8; --color-ink: #201b18; --color-navy: #171311; --color-lime: #ff7417; --color-lime-dark: #c84b00; --font-sans: "Manrope", "Arial", sans-serif; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #f5f0e8; }
+* { box-sizing: border-box; }
+::selection { background: #ff7417; color: #201b18; }
+.nav-link { position: relative; transition: color .25s ease; }
+.nav-link:hover { color: #ff7417; }
+.nav-link::after { content: ''; position: absolute; left: 0; bottom: -8px; width: 0; height: 2px; background: #ff7417; transition: width .25s ease; }
+.nav-link:hover::after { width: 100%; }
+.eyebrow { font-size: .72rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
+.product-card { transition: background .3s ease, transform .3s ease; }
+.product-card:hover { background: #f7f8f3; transform: translateY(-5px); }
+.footer-title { margin-bottom: 1rem; color: rgba(255,255,255,.42); font-size: .7rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.footer-link { display: flex; align-items: center; gap: .6rem; margin-top: .7rem; color: rgba(255,255,255,.78); font-size: .9rem; transition: color .2s ease; }
+a.footer-link:hover { color: #ff7417; }
+.product-bento { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease; }
+.product-bento:hover { transform: translateY(-8px); box-shadow: 0 28px 70px rgba(32,27,24,.12); }
+.footer-title-dark { margin-bottom: 1rem; color: rgba(32,27,24,.48); font-size: .68rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.footer-link-dark { display: flex; align-items: flex-start; gap: .55rem; margin-top: .7rem; color: rgba(32,27,24,.8); font-size: .86rem; font-weight: 650; line-height: 1.5; }
+a.footer-link-dark:hover { color: #201b18; text-decoration: underline; }
+.marquee { overflow: hidden; }
+.marquee-track { animation: marquee 24s linear infinite; }
+.reveal-up { animation: reveal-up .75s cubic-bezier(.2,.8,.2,1) both; }
+.hero-orb { animation: breathe 7s ease-in-out infinite alternate; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes reveal-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes breathe { to { transform: scale(1.18) translate(30px,-15px); opacity: .7; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

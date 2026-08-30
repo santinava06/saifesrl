@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 78" role="img" aria-labelledby="title desc">
+  <title id="title">SAIFE Industrias Plásticas</title>
+  <desc id="desc">Logotipo moderno de SAIFE inspirado en la marca original</desc>
+  <g fill="none" fill-rule="evenodd">
+    <path fill="#FFF8EF" d="M5 61h243v6H5z"/>
+    <text x="5" y="55" fill="#FF7417" font-family="Manrope,Arial,sans-serif" font-size="55" font-weight="800" letter-spacing="-2.4">SAIFE</text>
+    <circle cx="130" cy="8" r="6" fill="#FF7417"/>
+    <path stroke="#FF7417" stroke-width="2" stroke-linecap="round" d="M130 0v2m0 12v2m-8-8h2m12 0h2"/>
+    <text x="235" y="43" fill="#FFF8EF" font-family="Manrope,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.6">S.R.L.</text>
+    <text x="158" y="77" fill="#FF9A52" font-family="Manrope,Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="2">INDUSTRIAS PLÁSTICAS</text>
+  </g>
+</svg>
