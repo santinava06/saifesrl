@@ -1,25 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
+
+/* Manrope autoalojada (variable 400-800). Sin pedidos a fonts.googleapis.com. */
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/fonts/manrope-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/fonts/manrope-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @theme { --color-paper: #f5f0e8; --color-ink: #201b18; --color-navy: #171311; --color-lime: #ff7417; --color-lime-dark: #c84b00; --font-sans: "Manrope", "Arial", sans-serif; }
 html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; background: #f5f0e8; }
 * { box-sizing: border-box; }
-::selection { background: #ff7417; color: #201b18; }
+::selection { background: var(--color-lime); color: var(--color-ink); }
 .nav-link { position: relative; transition: color .25s ease; }
-.nav-link:hover { color: #ff7417; }
-.nav-link::after { content: ''; position: absolute; left: 0; bottom: -8px; width: 0; height: 2px; background: #ff7417; transition: width .25s ease; }
+.nav-link:hover { color: var(--color-lime); }
+.nav-link::after { content: ''; position: absolute; left: 0; bottom: -8px; width: 0; height: 2px; background: var(--color-lime); transition: width .25s ease; }
 .nav-link:hover::after { width: 100%; }
 .eyebrow { font-size: .72rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
-.product-card { transition: background .3s ease, transform .3s ease; }
-.product-card:hover { background: #f7f8f3; transform: translateY(-5px); }
-.footer-title { margin-bottom: 1rem; color: rgba(255,255,255,.42); font-size: .7rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
-.footer-link { display: flex; align-items: center; gap: .6rem; margin-top: .7rem; color: rgba(255,255,255,.78); font-size: .9rem; transition: color .2s ease; }
-a.footer-link:hover { color: #ff7417; }
 .product-bento { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease; }
 .product-bento:hover { transform: translateY(-8px); box-shadow: 0 28px 70px rgba(32,27,24,.12); }
-.footer-title-dark { margin-bottom: 1rem; color: rgba(32,27,24,.48); font-size: .68rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.footer-title-dark { margin-bottom: 1rem; color: rgba(32,27,24,.8); font-size: .68rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
 .footer-link-dark { display: flex; align-items: flex-start; gap: .55rem; margin-top: .7rem; color: rgba(32,27,24,.8); font-size: .86rem; font-weight: 650; line-height: 1.5; }
-a.footer-link-dark:hover { color: #201b18; text-decoration: underline; }
+a.footer-link-dark:hover { color: var(--color-ink); text-decoration: underline; }
 .marquee { overflow: hidden; }
 .marquee-track { animation: marquee 24s linear infinite; }
 .reveal-up { animation: reveal-up .75s cubic-bezier(.2,.8,.2,1) both; }
@@ -28,3 +26,5 @@ a.footer-link-dark:hover { color: #201b18; text-decoration: underline; }
 @keyframes reveal-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes breathe { to { transform: scale(1.18) translate(30px,-15px); opacity: .7; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 2px; box-shadow: 0 0 0 6px rgba(255,255,255,.92); border-radius: 4px; }
+.nav-link:focus-visible::after { width: 100%; }
